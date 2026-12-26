@@ -1,0 +1,8 @@
+{
+  "name": "For Sakshi — New Year 2027",
+  "description": "A romantic interactive New Year 2027 surprise website created for Sakshi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
